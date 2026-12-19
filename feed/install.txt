@@ -1,0 +1,3 @@
+sha256=c0404f233e931c29ac52e70adb0be4d3f3141d1dcb48fafb130cbda322c1e042
+bytes=513428698
+release=game-1.0.4
