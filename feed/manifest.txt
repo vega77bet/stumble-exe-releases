@@ -1,3 +1,3 @@
-version=1.0.6
-Mods/StumbleEXE.dll|9e8784d804ab93f33375e47c1e9086ae3941658b753f3a7dfcb477b63e7fd45d
-UserData/SkinEditor-dev/SkinEditor.dll|7006372e5b7e366817a4e0cfbc6f7470294dadd411075cc062f5bc6c8b2249f3
+version=1.0.7
+Mods/StumbleEXE.dll|e27dbf69fe8e7d592d01b7aab36594eb19e55fb319dcb9e4db894c9a83ba90e3
+UserData/SkinEditor-dev/SkinEditor.dll|b9e5572e9ec54ce323bb78cbef95ceda80c472ea5c4187391cceb88b64b35969
