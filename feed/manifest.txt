@@ -1,5 +1,5 @@
-version=1.0.8-alpha
-Mods/StumbleEXE.dll|8e27b050f964f6ed12dcfb6edbe29e4d599f115fc13df6800ae865821c3994d7
+version=1.0.9-alpha
+Mods/StumbleEXE.dll|0397d13b165c6790561ebd738546e8a59b013b35af0c10fee8b6b890b9cf74ee
 UserData/SkinEditor-dev/SkinEditor.dll|b9e5572e9ec54ce323bb78cbef95ceda80c472ea5c4187391cceb88b64b35969
 Plugins/ShopNavigationFix.dll|5051659585cbf0c4b720124f3d14556680a7511b677ce427f15ed16e1efea255
 UserData/EXE-Unique/unique.dat|faa869b277f1b8ba2e50116b1f7ab4614fecdff8a851feeddba3a1297e914ea0
