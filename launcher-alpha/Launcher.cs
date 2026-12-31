@@ -269,7 +269,7 @@ if(args.Length==2&&args[0]=="--verify-feed"){try{var r=ReadRelease(args[1]);fore
    string target=Path.GetFullPath(Game);if(Directory.Exists(target)&&Directory.EnumerateFileSystemEntries(target).Any())throw new Exception("Choose an empty game folder in Settings before installing.");
    var package=await Task.Run(()=>GetBasePackage(Feed));
    string parent=Path.GetDirectoryName(target);if(string.IsNullOrEmpty(parent))throw new Exception("Choose a game folder, not a drive root.");Directory.CreateDirectory(parent);
-   string id=Guid.NewGuid().ToString("N");stage=Path.Combine(Path.GetTempPath(),".s-"+id);zip=stage+".zip";Directory.CreateDirectory(stage);
+   string id=Guid.NewGuid().ToString("N");stage=Path.Combine(Home,".s-"+id);zip=stage+".zip";Directory.CreateDirectory(stage);
    status.Text="Downloading game...";detail.Text="Preparing download...";
    using(var w=new WebClient()){w.DownloadProgressChanged+=(o,e)=>{if(!IsDisposed){detail.Text=string.Format("{0:0}% - {1:0.0} / {2:0.0} MB",Math.Min(100,100.0*e.BytesReceived/package.Size),e.BytesReceived/1048576.0,package.Size/1048576.0);if(e.BytesReceived>package.Size)w.CancelAsync();}};await w.DownloadFileTaskAsync(new Uri(package.Url),zip);}
    status.Text="Verifying installation...";detail.Text="Checking signature and SHA-256.";
