@@ -14,10 +14,10 @@ class Release {
 }
 class Entry {public string Path,Hash; }
 partial class Launcher:Form {
- static readonly string[] Managed={"Mods/StumbleEXE.dll","UserData/SkinEditor-dev/SkinEditor.dll","Plugins/ShopNavigationFix.dll","UserData/EXE-Unique/unique.dat","UserData/EXE-Unique/PHANTEXE.png"};
+ static readonly string[] Managed={"Mods/StumbleEXE.dll","UserData/SkinEditor-dev/SkinEditor.dll","Plugins/ShopNavigationFix.dll","Plugins/ExeAjustes.dll","UserData/EXE-Unique/unique.dat","UserData/EXE-Unique/PHANTEXE.png"};
  static readonly string Home=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"StumbleEXELauncher");
  static string Game=Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"Game"),Feed="";
- static string Pub="<RSAKeyValue><Modulus>7oBj0H6zgdRvRk/AXTXlOG6SRic6bs6p+KZhSntGjfKJxsQuzWOaLJI6k72RZ7O1hDEtj0dyEe2E/7kIAd1Mv9yfsgx+6SNLl0sbR7JNYQJ7m63Mu26CPWUsPpTkzzI16pIvJO67fzfX4Im4aDtrZSoOjYuw0wA7G3P2Hkn+xIWR+npKufcaLQXGsQMTf5k2/m/QfPEWsmd+N6usG68dmRnV0pUFj55Qub04uL8UELrUVm4yILuLtYIp3jLmeawlaXWzKMoWv+8/YwKSFv6SrceZJ+XuGeZu2zB8go+UpTs3FU+SLyiVIrS18WTqLtUE7pJNu2i2lhoBscVpIPmrkQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue>";
+ static string Pub="<RSAKeyValue><Modulus>xeTwGLDU1VtWfXEq4FlKL2GFYwUTIF/jvE5/0wsR7dA2xZUG6FWfX69ZgZuS8FkHnuux0+Nk2TcjKv+C9PfB/la3Rj+iYX/Eyvw56TocFG/0JibCLbDQlmUSv0TY0lcFQNF+B/BvquLtAPmKSjLX/Vyso0RyJ66mvZeMrYjzX0vtb9zLsHyWnKZVV5GhDbsX/PkiMgUbV1GNVRC5laab9nPn1ffM+Oj1H5TH6rjy+DKwh61q+l1VJAu9I3xRwRJoFzPqIDN0GWYCFTwFfO+X5h1jiTad/8SrAj2Z+xK8hf7WMkS3Mj3Fvm/gAe2rLxfwaNS2g9ZzNZY+nftUprEQiQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue>";
  static Color Bg=Color.FromArgb(21,23,27), PanelBg=Color.FromArgb(32,35,41), Red=Color.FromArgb(247,66,72), Muted=Color.FromArgb(163,175,191);
  Panel body; Label status,detail; Button play; TextBox logs; bool busy;
  static string Config=Path.Combine(Home,"settings.txt");
